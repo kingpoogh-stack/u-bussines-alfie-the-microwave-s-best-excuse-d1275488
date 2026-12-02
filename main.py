@@ -8,7 +8,7 @@ from pathlib import Path
 
 def generate_excuse() -> str:
     # Deadpan first-person excuse from a non-heating spinning microwave
-    return "Your leftover lasagna is still cold as a glacier, but I’m keeping the glass tray spinning because dramatic momentum is half the battle.\n"
+    return "Your leftover lasagna is still frozen solid, but I’m keeping the glass tray spinning to provide ambient entertainment while you rethink dinner.\n"
 
 def main() -> None:
     output_dir = Path("/output")
